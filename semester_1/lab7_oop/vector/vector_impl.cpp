@@ -4,7 +4,7 @@
 Vector::Vector() : ptr_(nullptr), size_(0), capacity_(0) {
 }
 Vector::Vector(const int64_t n) {
-    ptr_ = new int[n]{};
+    ptr_ = new int[n]{}; // new int[0]
     size_ = n;
     capacity_ = n;
 }
@@ -69,6 +69,13 @@ int64_t Vector::Capacity() const {
     return capacity_;
 }
 void Vector::PushBack(const int& x) {
+
+	// if (size_ == capacity_) {
+	// 	Reserve(capacity_ == 0 ? 1 : 2 * capacity_);
+	// }
+	// ptr_[size_] = x;
+	// ++size_;
+
     if (size_ < capacity_) {
         ptr_[size_] = x;
         size_++;

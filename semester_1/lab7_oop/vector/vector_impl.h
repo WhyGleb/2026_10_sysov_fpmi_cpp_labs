@@ -29,6 +29,7 @@ public:
 
 private:
     int* ptr_;
+	
     int64_t size_;
     int64_t capacity_;
 };
